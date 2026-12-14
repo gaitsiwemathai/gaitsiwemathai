@@ -1,161 +1,120 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Gaitsiwe Mathai cybercore banner" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3200&pause=900&color=00F0FF&background=07060F00&center=true&vCenter=true&width=820&height=50&lines=BOOTING+GAITSIWE.EXE...;LOADING+EIGENVECTORS...+OK;TRAINING+NEURAL+NET...+LOSS%3A+NaN;ROUTING+PHOTONS+THROUGH+FIBRE...+OK;SEGFAULT+DETECTED+%F0%9F%90%9B+REBOOTING" alt="Boot sequence" />
-
-![Scientific ML](https://img.shields.io/badge/SCIENTIFIC_ML-07060F?style=for-the-badge&logo=pytorch&logoColor=B44CFF)
-![Embedded ML](https://img.shields.io/badge/EMBEDDED_ML-07060F?style=for-the-badge&logo=arduino&logoColor=00F0FF)
-![Optical Networking](https://img.shields.io/badge/OPTICAL_NETWORKING-07060F?style=for-the-badge&logo=cisco&logoColor=B44CFF)
-![HPC Networking](https://img.shields.io/badge/HPC_NETWORKING-07060F?style=for-the-badge&logo=linux&logoColor=00F0FF)
+<img src="assets/hero.svg" alt="Compiled Orchid — Gaitsiwe Mathai" width="100%"/>
 
 </div>
 
----
+<img src="assets/sec0.svg" alt="Abstract" width="100%"/>
 
-### 💾 `SYSTEM_INFO`
+<p align="center"><i>
+I am an undergraduate studying Mathematical Sciences (mathematics, applied mathematics and computer science).<br/>
+My aim is to combine mathematics, programming and engineering to <b>build, automate and optimise</b> advanced network and computational systems.<br/>
+This page is a lab notebook, not a trophy cabinet: it shows what I am studying and building, and it grows as I do.
+</i></p>
 
-```text
-┌──────────────────────────────────────────────────────────┐
-│  USER      : Gaitsiwe Mathai  (gaitsiwemathai)           │
-│  STATUS    : Undergraduate.exe — still compiling...      │
-│  RUNTIME   : between eigenvectors, network packets,      │
-│              and segmentation faults                     │
-│  MODULES   : Scientific ML | Embedded ML                 │
-│              Network Automation & Programmability        │
-│              Optical Networking | HPC Networking         │
-│  FUEL      : coffee, spite, Stack Overflow               │
-│  OPEN_TO   : collaboration [TRUE]                        │
-└──────────────────────────────────────────────────────────┘
-```
-
----
-
-### 🧠 `neural_core.sys`
+<img src="assets/sec1.svg" alt="Mathematical Foundation" width="100%"/>
 
 <div align="center">
-<img src="./assets/neural-net.svg" alt="Animated neural network" width="100%" />
+<img src="assets/foundation.svg" alt="Map from discrete mathematics, algorithms, probability, linear algebra, calculus and numerical analysis to four engineering disciplines" width="100%"/>
 </div>
 
-**Scientific ML** · physics-informed networks, differentiable simulation, surrogate models
-
-$$\mathcal{L}(\theta) = \underbrace{\lVert u_\theta - u_{\text{data}} \rVert^2}_{\text{data}} + \underbrace{\lVert \mathcal{N}[u_\theta] \rVert^2}_{\text{physics residual}}$$
-
-**Embedded ML** · quantization, pruning and inference on microcontrollers with kilobytes of RAM
-
-```math
-W_q = \mathrm{round}\left(\frac{W}{s}\right) + z \quad\Rightarrow\quad \text{32 bits} \to \text{8 bits}
-```
-
-
-🔍 Currently building: **Lightweight physics - informed neural networks for embedded systems**
-
----
-
-### 🌐 `network_topology.sys`
+<img src="assets/sec2.svg" alt="Focus Areas" width="100%"/>
 
 <div align="center">
-<img src="./assets/network.svg" alt="Animated network topology" width="100%" />
+<img src="assets/pillars.svg" alt="Network Automation, Network Infrastructure, Machine Learning Research and High-Performance Computing" width="100%"/>
 </div>
 
-**Network Automation & Programmability** · configs, monitoring and deployments as code (APIs, NETCONF/YANG)
-**Optical Networking** · fibre links, WDM, and moving bits as photons
-**High Performance Networking** · low latency, high throughput, packet-level analysis
+<img src="assets/sec3.svg" alt="Technology Stack" width="100%"/>
 
-$$C = B \log_2\!\left(1 + \tfrac{S}{N}\right) \qquad \text{(Shannon: the speed limit of every link)}$$
+> **Draft tiers — edit these to match reality.** I sorted the tools from my interest list; move any badge between tiers so it reflects what you genuinely use today.
 
-🔍 Currently building: **Automated network performance monitoring and optimization for high spped optical networks**
+**`0x01` Currently using**
 
----
+![Python](https://img.shields.io/badge/Python-48B7C9?style=flat-square)
+![Git](https://img.shields.io/badge/Git-48B7C9?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-48B7C9?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-48B7C9?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-48B7C9?style=flat-square)
+![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-48B7C9?style=flat-square)
+![Wireshark](https://img.shields.io/badge/Wireshark-48B7C9?style=flat-square)
 
-### 🧮 `me.py`
+**`0x02` Currently learning**
 
-```python
-import numpy as np
+![SciPy](https://img.shields.io/badge/SciPy-9B8FE8?style=flat-square)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-9B8FE8?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-9B8FE8?style=flat-square)
+![Ansible](https://img.shields.io/badge/Ansible-9B8FE8?style=flat-square)
+![Netmiko](https://img.shields.io/badge/Netmiko-9B8FE8?style=flat-square)
+![NAPALM](https://img.shields.io/badge/NAPALM-9B8FE8?style=flat-square)
+![REST APIs](https://img.shields.io/badge/REST_APIs-9B8FE8?style=flat-square)
+![Cisco IOS](https://img.shields.io/badge/Cisco_IOS-9B8FE8?style=flat-square)
+![GNS3](https://img.shields.io/badge/GNS3-9B8FE8?style=flat-square)
+![C/C++](https://img.shields.io/badge/C/C++-9B8FE8?style=flat-square)
 
-class Gaitsiwe:
-    status = "Undergraduate.exe (still compiling...)"
+**`0x03` Intend to explore**
 
-    def __init__(self):
-        # life as a matrix
-        self.life = np.array([[1, 0],    # sleep
-                              [0, 1]])   # deadlines
-        # det = 1 on a good day, 0 in exam week (singular)
+![JAX](https://img.shields.io/badge/JAX-D8DDF8?style=flat-square)
+![CUDA](https://img.shields.io/badge/CUDA-D8DDF8?style=flat-square)
+![MPI](https://img.shields.io/badge/MPI-D8DDF8?style=flat-square)
+![OpenMP](https://img.shields.io/badge/OpenMP-D8DDF8?style=flat-square)
+![Slurm](https://img.shields.io/badge/Slurm-D8DDF8?style=flat-square)
+![Apptainer](https://img.shields.io/badge/Apptainer-D8DDF8?style=flat-square)
+![Juniper Junos](https://img.shields.io/badge/Juniper_Junos-D8DDF8?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-D8DDF8?style=flat-square)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-D8DDF8?style=flat-square)
+![Terraform](https://img.shields.io/badge/Terraform-D8DDF8?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-D8DDF8?style=flat-square)
 
-    def scientific_ml(self, physics):
-        return "teach a neural net the PDE, then argue about the boundary conditions"
+<img src="assets/sec4.svg" alt="Research and Learning Explorations" width="100%"/>
 
-    def embedded_ml(self, model):
-        return model.quantize().prune().squeeze_into(kilobytes=64)
+| Thread | The question I am chasing |
+|---|---|
+| **Scientific machine learning** | How can physical laws and differential equations be built into learning models, instead of learning everything from data alone? |
+| **Embedded machine learning** | What does a model look like once memory, energy and latency are hard constraints? |
+| **Network automation & programmability** | What changes when a network is treated as software: declared, versioned, tested and driven through APIs? |
+| **Optical networking** | How do signals travel through fibre, and which limits (loss, dispersion, noise) shape what a network can do? |
+| **High-performance networking** | Where do throughput and latency go, from the NIC to the application, and how do we measure it honestly? |
 
-    def automate(self, network):
-        return "why configure one router by hand when you can break fifty with a script"
+<img src="assets/sec5.svg" alt="Featured Repositories" width="100%"/>
 
-    def debug(self, bug):
-        return "printf('here');"   # no gdb was harmed
-```
+<!-- Replace REPO_NAME_1 and REPO_NAME_2 with your real repositories. Delete this block until you have pinned work. -->
+<p align="center">
+<a href="https://github.com/gaitsiwemathai/REPO_NAME_1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gaitsiwemathai&repo=REPO_NAME_1&bg_color=EAFBFC&title_color=48B7C9&text_color=34406E&icon_color=9B8FE8&border_color=D8DDF8&border_radius=16" alt="repo 1"/></a>
+<a href="https://github.com/gaitsiwemathai/REPO_NAME_2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gaitsiwemathai&repo=REPO_NAME_2&bg_color=EAFBFC&title_color=48B7C9&text_color=34406E&icon_color=9B8FE8&border_color=D8DDF8&border_radius=16" alt="repo 2"/></a>
+</p>
 
----
+<img src="assets/sec6.svg" alt="Engineering Experiments" width="100%"/>
 
-### ⚡ `toolchain.cfg`
+*Ideas waiting in the queue. They are plans, not claims; change the status as each one becomes real.*
 
-![Python](https://img.shields.io/badge/Python-07060F?style=for-the-badge&logo=python&logoColor=00F0FF)
-![C](https://img.shields.io/badge/C-07060F?style=for-the-badge&logo=c&logoColor=B44CFF)
-![C++](https://img.shields.io/badge/C++-07060F?style=for-the-badge&logo=cplusplus&logoColor=00F0FF)
-![Bash](https://img.shields.io/badge/Bash-07060F?style=for-the-badge&logo=gnubash&logoColor=B44CFF)
-![MATLAB](https://img.shields.io/badge/MATLAB-07060F?style=for-the-badge&logo=mathworks&logoColor=00F0FF)
-![PyTorch](https://img.shields.io/badge/PyTorch-07060F?style=for-the-badge&logo=pytorch&logoColor=00F0FF)
-![NumPy](https://img.shields.io/badge/NumPy-07060F?style=for-the-badge&logo=numpy&logoColor=00F0FF)
-![Ansible](https://img.shields.io/badge/Ansible-07060F?style=for-the-badge&logo=ansible&logoColor=B44CFF)
-![Docker](https://img.shields.io/badge/Docker-07060F?style=for-the-badge&logo=docker&logoColor=00F0FF)
-![Linux](https://img.shields.io/badge/Linux-07060F?style=for-the-badge&logo=linux&logoColor=B44CFF)
-![Wireshark](https://img.shields.io/badge/Wireshark-07060F?style=for-the-badge&logo=wireshark&logoColor=00F0FF)
-![Git](https://img.shields.io/badge/Git-07060F?style=for-the-badge&logo=git&logoColor=B44CFF)
+| `id` | Experiment | Mathematics it exercises | Status |
+|---|---|---|---|
+| `exp-01` | Spectral analysis of network topologies (graph Laplacian eigenvalues) | discrete maths, linear algebra | `queued` |
+| `exp-02` | Python config-automation pipeline against a GNS3 lab, versioned in Git | algorithms, APIs | `queued` |
+| `exp-03` | Packet-queue simulation compared with queueing theory | probability, numerical methods | `queued` |
+| `exp-04` | Neural network and autodiff from scratch in NumPy, then compared with PyTorch | calculus, linear algebra | `queued` |
+| `exp-05` | Physics-informed network for the heat equation vs a finite-difference baseline | numerical analysis, scientific ML | `queued` |
+| `exp-06` | Parallel stencil / matrix multiply scaling study (OpenMP, then MPI, then CUDA) | numerical methods, parallel algorithms | `queued` |
 
----
+<img src="assets/sec7.svg" alt="Contribution Activity" width="100%"/>
 
-### 🧭 `brain_topology.mmd`
+<p align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=gaitsiwemathai&show_icons=true&hide_border=true&bg_color=EAFBFC&title_color=48B7C9&text_color=34406E&icon_color=9B8FE8&ring_color=55C5D4&border_radius=16" alt="stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaitsiwemathai&layout=compact&hide_border=true&bg_color=EAFBFC&title_color=48B7C9&text_color=34406E&border_radius=16" alt="top languages"/>
+</p>
+<p align="center">
+<img src="https://streak-stats.demolab.com/?user=gaitsiwemathai&hide_border=true&background=EAFBFC&ring=55C5D4&fire=9B8FE8&currStreakLabel=48B7C9&sideLabels=34406E&currStreakNum=34406E&sideNums=34406E&dates=5A6A9A&border=D8DDF8" alt="streak"/>
+</p>
 
-```mermaid
-%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#0E0B1F','primaryBorderColor':'#B44CFF','lineColor':'#00F0FF','primaryTextColor':'#C9D6FF','fontFamily':'monospace'}}}%%
-graph LR
-    A[Eigenvectors] -->|SYN| B((Brain))
-    S[Scientific ML] -->|gradients| B
-    T[Embedded ML] -->|64KB limit| B
-    O[Optical Networking] -->|photons| B
-    H[HPC Networking] -->|packets| B
-    D[Segfaults] -->|ERROR 11| B
-    B -->|SYN-ACK| E[Degree.exe]
-    E -->|loading...| F[Graduation 🎓]
-```
+<img src="assets/sec8.svg" alt="Future Ambitions" width="100%"/>
 
----
-
-### 📊 `telemetry.log`
+- [ ] **Near term:** turn the lab queue into public, documented repositories.
+- [ ] **Networking:** build a programmable lab, then reason about its performance and reliability with data.
+- [ ] **Machine learning:** understand the theory of optimisation and learning well enough to implement it from first principles.
+- [ ] **HPC:** write parallel code, measure how it scales, and learn why it falls short of ideal.
+- [ ] **Long term:** work where advanced networking, ML research and high-performance computing meet.
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=gaitsiwemathai&show_icons=true&hide_border=false&bg_color=07060F&title_color=00F0FF&text_color=C9D6FF&icon_color=B44CFF&border_color=B44CFF" height="160" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaitsiwemathai&layout=compact&hide_border=false&bg_color=07060F&title_color=00F0FF&text_color=C9D6FF&border_color=00F0FF" height="160" />
-
+<img src="assets/footer.svg" alt="Compiled Orchid" width="100%"/>
 </div>
 
-```diff
-+ models squeezed onto microcontrollers: several
-+ routers automated instead of hand-configured: yes
-+ photons routed: countless
-- segfaults avoided: 0 (they find me)
-- RAM available on the MCU: what RAM
-```
-
----
-
-<div align="center">
-
-```text
-> exit 0   // thanks for visiting. go touch some grass, then come back.
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B44CFF,100:00F0FF&height=90&section=footer" width="100%" />
-
-</div>
