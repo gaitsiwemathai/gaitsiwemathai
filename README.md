@@ -26,8 +26,6 @@ This page is a lab notebook, not a trophy cabinet: it shows what I am studying a
 
 <img src="assets/sec3.svg" alt="Technology Stack" width="100%"/>
 
-> **Draft tiers — edit these to match reality.** I sorted the tools from my interest list; move any badge between tiers so it reflects what you genuinely use today.
-
 **`0x01` Currently using**
 
 ![Python](https://img.shields.io/badge/Python-48B7C9?style=flat-square)
@@ -75,17 +73,10 @@ This page is a lab notebook, not a trophy cabinet: it shows what I am studying a
 | **Optical networking** | How do signals travel through fibre, and which limits (loss, dispersion, noise) shape what a network can do? |
 | **High-performance networking** | Where do throughput and latency go, from the NIC to the application, and how do we measure it honestly? |
 
-<img src="assets/sec5.svg" alt="Featured Repositories" width="100%"/>
-
-<!-- Replace REPO_NAME_1 and REPO_NAME_2 with your real repositories. Delete this block until you have pinned work. -->
-<p align="center">
-<a href="https://github.com/gaitsiwemathai/REPO_NAME_1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gaitsiwemathai&repo=REPO_NAME_1&bg_color=EAFBFC&title_color=48B7C9&text_color=34406E&icon_color=9B8FE8&border_color=D8DDF8&border_radius=16" alt="repo 1"/></a>
-<a href="https://github.com/gaitsiwemathai/REPO_NAME_2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gaitsiwemathai&repo=REPO_NAME_2&bg_color=EAFBFC&title_color=48B7C9&text_color=34406E&icon_color=9B8FE8&border_color=D8DDF8&border_radius=16" alt="repo 2"/></a>
-</p>
 
 <img src="assets/sec6.svg" alt="Engineering Experiments" width="100%"/>
 
-*Ideas waiting in the queue. They are plans, not claims; change the status as each one becomes real.*
+*Ideas waiting in the queue. They are plans, not claims*
 
 | `id` | Experiment | Mathematics it exercises | Status |
 |---|---|---|---|
